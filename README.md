@@ -1,3 +1,5 @@
+> [!NOTE]
+> **Fork Focus (`dmillerzx/driftdroid`):** This fork is focused specifically on **Mario Kart Wii Deluxe X.5** (Pulsar/Kamek) support on native ARM64 Android handhelds (tested on Retroid Pocket 5 / Snapdragon 865 / Adreno 650). Base Mario Kart Wii and upstream Retro Rewind are **not** primary test targets here, though any general fixes or improvements that help upstream are welcome to be shared back with the community.
 
 # DriftDroid
 
